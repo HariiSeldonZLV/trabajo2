@@ -1,0 +1,95 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 10px;
+  padding: 10px;
+  background-color: #3009ce;
+}
+
+h1 {
+  color: #f3f3f3;
+  text-align: center;
+  padding: 20px;
+}
+
+div {
+  background-color: #5507dc;
+  padding: 15px;
+  margin: 15px;
+  border-radius: 8px;
+  font-size: large;
+  font-style: oblique;
+  font-family: verdana;
+  color: #fefefe;
+}
+
+ul {
+  background-color: #0226d9;
+  padding: 10px;
+  border-radius: 5px;
+  font-family: verdana;
+  color: #f3f3f3
+}
+
+p {
+  font-size: 16px;
+  line-height: 1.5;
+  color: #fffdfd;
+  margin: 20px;
+}
+
+a {
+  color: #0066cc;
+  text-decoration: none;
+}
+
+footer {
+  background-image: url("ASSETS/CSS/camionbackground.JPG");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: white;
+  text-align: center;
+  padding: 40px 0;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #ffffff;
+}
+
+@media (max-width: 600px) {
+  body {
+    background-color: #044ec6;
+  }
+
+  p {
+    font-size: 14px;
+    color: #000000;
+  }
+}
+
+@media (min-width: 601px) and (max-width: 1200px) {
+  body {
+    background-color: #ec0909;
+  }
+
+  p {
+    font-size: 15px;
+    color: #fefefe;
+  }
+
+  .flex-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+  }
+
+  .item {
+    padding: 20px;
+    margin: 5px;
+  }
