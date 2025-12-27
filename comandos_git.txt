@@ -1,15 +1,125 @@
-git --
-version Muestra la versión instalada de Git. git --version
-git init Inicializa un repositorio Git en la carpeta
-actual. git init
-git add Agrega cambios al área de preparación
-(staging).
-git add . (agrega todos los
-archivos)
-git commit Registra los cambios con un mensaje
-descriptivo.
-git commit -m "Primer
-commit"
-git status Muestra el estado del repo: cambios,
-staging, rama, etc. git status
+djesa@Denis-PC MINGW64 ~/OneDrive/Escritorio/TRABAJO 2
+$ git status
+fatal: not a git repository (or any of the parent directories): .git
+
+djesa@Denis-PC MINGW64 ~/OneDrive/Escritorio/TRABAJO 2
+$ git init
+Initialized empty Git repository in C:/Users/djesa/OneDrive/Escritorio/TRABAJO 2/.git/
+
+djesa@Denis-PC MINGW64 ~/OneDrive/Escritorio/TRABAJO 2 (master)
+$ git status
+On branch master
+
+No commits yet
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        ASSETS/
+        CONTACTO.html
+        Captura de pantalla 2025-12-27 172056.png
+        NOSOTROS.html
+        comandos_git.txt
+        index.html
+
+nothing added to commit but untracked files present (use "git add" to track)
+
+djesa@Denis-PC MINGW64 ~/OneDrive/Escritorio/TRABAJO 2 (master)
+$ git add .
+warning: in the working copy of 'ASSETS/CSS/bootstrap-grid.css', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'ASSETS/CSS/bootstrap-grid.min.css', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'ASSETS/CSS/bootstrap-reboot.css', LF will be replaced by CRLF the next time Git touches it 
+warning: in the working copy of 'ASSETS/CSS/bootstrap-reboot.min.css', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'ASSETS/CSS/bootstrap.css', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'ASSETS/CSS/bootstrap.min.css', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'ASSETS/js/bootstrap.bundle.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'ASSETS/js/bootstrap.bundle.min.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'ASSETS/js/bootstrap.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'ASSETS/js/bootstrap.min.js', LF will be replaced by CRLF the next time Git touches it
+
+djesa@Denis-PC MINGW64 ~/OneDrive/Escritorio/TRABAJO 2 (master)
+$ git status
+On branch master
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+        new file:   ASSETS/CSS/ASSETS/CSS/camionbackground.JPG
+        new file:   ASSETS/CSS/bootstrap-grid.css
+        new file:   ASSETS/CSS/bootstrap-grid.css.map
+        new file:   ASSETS/CSS/bootstrap-grid.min.css
+        new file:   ASSETS/CSS/bootstrap-grid.min.css.map
+        new file:   ASSETS/CSS/bootstrap-reboot.css
+        new file:   ASSETS/CSS/bootstrap-reboot.css.map
+        new file:   ASSETS/CSS/bootstrap-reboot.min.css
+        new file:   ASSETS/CSS/bootstrap-reboot.min.css.map
+        new file:   ASSETS/CSS/bootstrap.css
+        new file:   ASSETS/CSS/bootstrap.css.map
+        new file:   ASSETS/CSS/bootstrap.min.css
+        new file:   ASSETS/CSS/bootstrap.min.css.map
+        new file:   ASSETS/CSS/styles.css
+        new file:   ASSETS/js/bootstrap.bundle.js
+        new file:   ASSETS/js/bootstrap.bundle.js.map
+        new file:   ASSETS/js/bootstrap.bundle.min.js
+        new file:   ASSETS/js/bootstrap.bundle.min.js.map
+        new file:   ASSETS/js/bootstrap.js
+        new file:   ASSETS/js/bootstrap.js.map
+        new file:   ASSETS/js/bootstrap.min.js
+        new file:   ASSETS/js/bootstrap.min.js.map
+        new file:   CONTACTO.html
+        new file:   Captura de pantalla 2025-12-27 172056.png
+        new file:   NOSOTROS.html
+        new file:   comandos_git.txt
+        new file:   index.html
+
+
+djesa@Denis-PC MINGW64 ~/OneDrive/Escritorio/TRABAJO 2 (master)
+$ git commit -m "PRIMER COMMINT PROYECTO"
+[master (root-commit) 87b187b] PRIMER COMMINT PROYECTO
+ 27 files changed, 26085 insertions(+)
+ create mode 100644 ASSETS/CSS/ASSETS/CSS/camionbackground.JPG
+ create mode 100644 ASSETS/CSS/bootstrap-grid.css
+ create mode 100644 ASSETS/CSS/bootstrap-grid.css.map
+ create mode 100644 ASSETS/CSS/bootstrap-grid.min.css
+ create mode 100644 ASSETS/CSS/bootstrap-grid.min.css.map
+ create mode 100644 ASSETS/CSS/bootstrap-reboot.css
+ create mode 100644 ASSETS/CSS/bootstrap-reboot.css.map
+ create mode 100644 ASSETS/CSS/bootstrap-reboot.min.css
+ create mode 100644 ASSETS/CSS/bootstrap-reboot.min.css.map
+ create mode 100644 ASSETS/CSS/bootstrap.css
+ create mode 100644 ASSETS/CSS/bootstrap.css.map
+ create mode 100644 ASSETS/CSS/bootstrap.min.css
+ create mode 100644 ASSETS/CSS/bootstrap.min.css.map
+ create mode 100644 ASSETS/CSS/styles.css
+ create mode 100644 ASSETS/js/bootstrap.bundle.js
+ create mode 100644 ASSETS/js/bootstrap.bundle.js.map
+ create mode 100644 ASSETS/js/bootstrap.bundle.min.js
+ create mode 100644 ASSETS/js/bootstrap.bundle.min.js.map
+ create mode 100644 ASSETS/js/bootstrap.js
+ create mode 100644 ASSETS/js/bootstrap.js.map
+ create mode 100644 ASSETS/js/bootstrap.min.js
+ create mode 100644 ASSETS/js/bootstrap.min.js.map
+ create mode 100644 CONTACTO.html
+ create mode 100644 Captura de pantalla 2025-12-27 172056.png
+ create mode 100644 NOSOTROS.html
+ create mode 100644 comandos_git.txt
+ create mode 100644 index.html
+
+djesa@Denis-PC MINGW64 ~/OneDrive/Escritorio/TRABAJO 2 (master)
+$ git remote add origin https://github.com/HariiSeldonZLV/trabajo2.git
+git branch -M main
+git push -u origin main
+info: please complete authentication in your browser...
+Enumerating objects: 34, done.
+Counting objects: 100% (34/34), done.
+Delta compression using up to 12 threads
+Compressing objects: 100% (32/32), done.
+Writing objects: 100% (34/34), 12.09 MiB | 3.33 MiB/s, done.
+Total 34 (delta 12), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (12/12), done.
+To https://github.com/HariiSeldonZLV/trabajo2.git
+ * [new branch]      main -> main
+branch 'main' set up to track 'origin/main'.
+
+djesa@Denis-PC MINGW64 ~/OneDrive/Escritorio/TRABAJO 2 (main)
 
